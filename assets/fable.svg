@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" width="420" height="250" role="img" aria-label="FABLE: a radar sweep over a network with one account flagged red"><title>FABLE: a radar sweep over a network with one account flagged red</title>
+<style>
+.bob{animation:bob 3.2s ease-in-out infinite}
+.tw{animation:tw 3s ease-in-out infinite}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.dash{animation:dash 1.6s linear infinite}
+.spin{animation:spin 8s linear infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes tw{50%{opacity:.2}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes dash{to{stroke-dashoffset:-24}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sweep{transform-origin:210px 80px;animation:spin 5s linear infinite}.al{transform-origin:330px 58px;animation:al 1.7s ease-out infinite}@keyframes al{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.3);opacity:0}}.dot{animation:mv 3s ease-in-out infinite}@keyframes mv{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(68px,28px);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="r"><rect width="420" height="250" rx="18"/></clipPath>
+<radialGradient id="bg" cx=".35" cy=".1" r="1.1"><stop offset="0" stop-color="#164a61"/><stop offset=".55" stop-color="#0c2a3a"/><stop offset="1" stop-color="#06141d"/></radialGradient></defs>
+<g clip-path="url(#r)"><rect width="420" height="250" fill="url(#bg)"/><g><g fill="none" stroke="#2f6d84" stroke-width="1.5"><circle cx="210" cy="80" r="34"/><circle cx="210" cy="80" r="66"/><circle cx="210" cy="80" r="100"/></g>
+<g class="sweep"><path d="M210 80 L340 80 A130 130 0 0 0 310 -3Z" fill="#5fe0c0" opacity=".2"/><path d="M210 80H340" stroke="#7df0d2" stroke-width="2"/></g><path d="M70 40L150 36" stroke="#3f7d95" stroke-width="2"/><path d="M70 40L110 104" stroke="#3f7d95" stroke-width="2"/><path d="M110 104L168 112" stroke="#3f7d95" stroke-width="2"/><path d="M150 36L210 80" stroke="#3f7d95" stroke-width="2"/><path d="M168 112L210 80" stroke="#3f7d95" stroke-width="2"/><path d="M262 30L210 80" stroke="#3f7d95" stroke-width="2"/><path d="M276 108L210 80" stroke="#3f7d95" stroke-width="2"/><path d="M262 30L330 58" stroke="#3f7d95" stroke-width="2"/><path d="M330 58L364 112" stroke="#3f7d95" stroke-width="2"/><path d="M276 108L300 140" stroke="#3f7d95" stroke-width="2"/><path d="M52 120L110 104" stroke="#3f7d95" stroke-width="2"/><circle cx="70" cy="40" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="110" cy="104" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="150" cy="36" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="168" cy="112" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="262" cy="30" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="276" cy="108" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="364" cy="112" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="300" cy="140" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/><circle cx="52" cy="120" r="7" fill="#123b4d" stroke="#6fc7e6" stroke-width="2.500"/>
+<circle class="dot" cx="262" cy="30" r="4" fill="#ff8a7d"/><circle class="al" cx="330" cy="58" r="15" fill="none" stroke="#ff5e57" stroke-width="3"/><circle cx="330" cy="58" r="9" fill="#ff5e57"/>
+<path d="M210 50 l26 9 v18 q0 22 -26 34 q-26 -12 -26 -34 v-18Z" fill="#0d3346" stroke="#7df0d2" stroke-width="3" stroke-linejoin="round"/><path d="M199 80 l8 9 l15 -18" fill="none" stroke="#7df0d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect y="152" width="420" height="98" fill="#06121a"/><rect y="152" width="420" height="3" fill="#ff8a7d"/>
+<text x="22" y="185" font-family="'Segoe UI',Inter,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="750" fill="#fff">FABLE</text>
+<text x="22" y="209" font-family="'Segoe UI',Inter,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cfe3ea">Spots insider threats from behaviour shifts</text>
+<text x="22" y="233" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#ff8a7d">FastAPI · scikit-learn · React</text></g></svg>

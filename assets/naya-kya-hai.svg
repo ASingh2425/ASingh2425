@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" width="420" height="250" role="img" aria-label="Naya Kya Hai: a phone speaks to a grandfather and circles the right button"><title>Naya Kya Hai: a phone speaks to a grandfather and circles the right button</title>
+<style>
+.bob{animation:bob 3.2s ease-in-out infinite}
+.tw{animation:tw 3s ease-in-out infinite}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.dash{animation:dash 1.6s linear infinite}
+.spin{animation:spin 8s linear infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes tw{50%{opacity:.2}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes dash{to{stroke-dashoffset:-24}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bl{animation:bl 4.5s infinite}@keyframes bl{0%,94%,100%{opacity:1}96%{opacity:0}}.ring{transform-origin:68px 122px;animation:rg 1.5s ease-out infinite}@keyframes rg{0%{transform:scale(.8)}100%{transform:scale(1.5);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="r"><rect width="420" height="250" rx="18"/></clipPath>
+<radialGradient id="bg" cx=".35" cy=".1" r="1.1"><stop offset="0" stop-color="#164a61"/><stop offset=".55" stop-color="#0c2a3a"/><stop offset="1" stop-color="#06141d"/></radialGradient></defs>
+<g clip-path="url(#r)"><rect width="420" height="250" fill="url(#bg)"/><g><g transform="translate(118 92)"><path d="M-62 70 Q-58 34 0 34 Q58 34 62 70Z" fill="#e9e2d0"/><path d="M-9 34 L0 52 L9 34Z" fill="#c98f66"/>
+<ellipse cx="-38" cy="-4" rx="8" ry="11" fill="#c98f66"/><ellipse cx="38" cy="-4" rx="8" ry="11" fill="#c98f66"/><ellipse rx="38" ry="42" fill="#d9a077"/>
+<path d="M-38 -12 Q-42 -50 0 -50 Q42 -50 38 -12 Q30 -32 0 -33 Q-30 -32 -38 -12Z" fill="#f4f4f0"/>
+<path d="M-24 -17 q8 -6 16 0 M8 -17 q8 -6 16 0" stroke="#f4f4f0" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g class="bl"><circle cx="-15" cy="-3" r="3.4" fill="#2a1a12"/><circle cx="16" cy="-3" r="3.4" fill="#2a1a12"/></g>
+<g fill="none" stroke="#1c2e3a" stroke-width="2.6"><circle cx="-15" cy="-3" r="12"/><circle cx="16" cy="-3" r="12"/><path d="M-3 -4 q3.500 -3 7 0"/></g>
+<path d="M-19 19 Q-9 8 0 15 Q9 8 19 19 Q9 23 0 19 Q-9 23 -19 19Z" fill="#fff"/><path d="M-8 25 Q0 31 8 25" stroke="#8a4a35" stroke-width="2.5" fill="none" stroke-linecap="round"/></g><path class="tw" style="animation-duration:1.8s;animation-delay:0.0s" d="M246 78 Q238 88 246 98" fill="none" stroke="#f2c14e" stroke-width="4" stroke-linecap="round"/><path class="tw" style="animation-duration:1.8s;animation-delay:0.25s" d="M233 70 Q223 88 233 106" fill="none" stroke="#f2c14e" stroke-width="4" stroke-linecap="round"/><path class="tw" style="animation-duration:1.8s;animation-delay:0.5s" d="M220 62 Q208 88 220 114" fill="none" stroke="#f2c14e" stroke-width="4" stroke-linecap="round"/><g transform="translate(262 10)"><rect width="92" height="160" rx="14" fill="#0a1218" stroke="#7fa9ba" stroke-width="3"/><rect x="8" y="12" width="76" height="140" rx="6" fill="#eaf4ef"/>
+<rect x="8" y="12" width="76" height="20" fill="#2a9d74"/><circle cx="21" cy="22" r="5" fill="#fff"/><rect x="31" y="19" width="32" height="6" rx="3" fill="#fff"/>
+<rect x="15" y="42" width="44" height="14" rx="7" fill="#c9ded5"/><rect x="33" y="62" width="44" height="14" rx="7" fill="#9adfbe"/><rect x="15" y="82" width="36" height="14" rx="7" fill="#c9ded5"/>
+<circle cx="25" cy="122" r="9" fill="#8fb3c0"/><circle cx="46" cy="122" r="9" fill="#8fb3c0"/><circle cx="68" cy="122" r="9" fill="#ff8a3d"/><circle class="ring" cx="68" cy="122" r="15" fill="none" stroke="#f2b01e" stroke-width="4"/></g></g>
+<rect y="152" width="420" height="98" fill="#06121a"/><rect y="152" width="420" height="3" fill="#f2c14e"/>
+<text x="22" y="185" font-family="'Segoe UI',Inter,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="750" fill="#fff">Naya Kya Hai</text>
+<text x="22" y="209" font-family="'Segoe UI',Inter,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cfe3ea">Explains app updates to grandparents, in Hindi</text>
+<text x="22" y="233" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#f2c14e">JavaScript · Gemini · offline-ready</text></g></svg>
